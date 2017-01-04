@@ -2,6 +2,8 @@
 
 # Curso Breakers 2
 
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Logo-breakers.jpg)
+
 ## Ficha
 * **Fecha comienzo**: Martes, 27-Dic-2016
 * **Fecha de fin**: Martes, 10-Enero-2017
@@ -15,4 +17,9 @@
 * [Sesión 1: Kick-off](https://goo.gl/photos/N4fupvNoSJFCsr7e9)
 * [Sesión 2: Diseño 2D (I)](https://goo.gl/photos/xACsnMr2eDgwEQVm6)
 * [Sesión 3: Diseño 2D (II). Camisetas](https://goo.gl/photos/H6xyCA4hXvtvYP9WA)
+
+## Máquinas y Equipos
+
+TODO
+
 
