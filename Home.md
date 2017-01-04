@@ -1,1 +1,2 @@
-Welcome to the Curso-fabricacion-digital-Breakers-2 wiki!
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers-2/raw/master/wiki/breakers-2-portada.jpg)
+
