@@ -18,6 +18,8 @@
 * [Sesión 2: Diseño 2D (I)](https://goo.gl/photos/xACsnMr2eDgwEQVm6)
 * [Sesión 3: Diseño 2D (II). Camisetas](https://goo.gl/photos/H6xyCA4hXvtvYP9WA)
 
+TODO
+
 ## Máquinas y Equipos
 
 TODO
