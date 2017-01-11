@@ -17,6 +17,14 @@
 * [Sesión 1: Kick-off](https://goo.gl/photos/N4fupvNoSJFCsr7e9)
 * [Sesión 2: Diseño 2D (I)](https://goo.gl/photos/xACsnMr2eDgwEQVm6)
 * [Sesión 3: Diseño 2D (II). Camisetas](https://goo.gl/photos/H6xyCA4hXvtvYP9WA)
+* Sesión 4
+* Sesión 5
+* Sesión 6
+* Sesión 7
+* Sesión 8
+* Sesión 9
+* [Sesión 10: Visita al Makespace Madrid]()
+
 
 TODO
 
