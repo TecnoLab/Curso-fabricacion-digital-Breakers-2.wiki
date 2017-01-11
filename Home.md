@@ -23,7 +23,7 @@
 * Sesión 7
 * Sesión 8
 * Sesión 9
-* [Sesión 10: Visita al Makespace Madrid]()
+* [Sesión 10: Visita al Makespace Madrid](https://goo.gl/photos/89VvyEqQWU2DwE8i6)
 
 
 TODO
