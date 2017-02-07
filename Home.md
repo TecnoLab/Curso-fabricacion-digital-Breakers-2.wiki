@@ -22,7 +22,7 @@
 * [Sesión 6: Electrónica](https://goo.gl/photos/zGSqa7GqwT7s5YVm9)
 * [Sesión 7: Proyectos](https://goo.gl/photos/sMFJYh2vLRovu5JH6)
 * [Sesión 8: Proyectos](https://goo.gl/photos/BxWKq76axS21JFgF9)
-* Sesión 9
+* [Sesión 9: Proyectos](https://goo.gl/photos/jXFFJRUtoDoZKqun7)
 * [Sesión 10: Visita al Makespace Madrid](https://goo.gl/photos/89VvyEqQWU2DwE8i6)
 
 
