@@ -17,7 +17,7 @@
 * [Sesión 1: Kick-off](https://goo.gl/photos/N4fupvNoSJFCsr7e9)
 * [Sesión 2: Diseño 2D (I)](https://goo.gl/photos/xACsnMr2eDgwEQVm6)
 * [Sesión 3: Diseño 2D (II). Camisetas](https://goo.gl/photos/H6xyCA4hXvtvYP9WA)
-* Sesión 4
+* [Sesión 4: Diseño 3D (I): Paso del 2D al 3D](https://goo.gl/photos/85PGmktD5Kt8DtNi9)
 * Sesión 5
 * Sesión 6
 * Sesión 7
