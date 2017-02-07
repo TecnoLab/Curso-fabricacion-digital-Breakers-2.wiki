@@ -20,7 +20,7 @@
 * [Sesión 4: Diseño 3D (I): Paso del 2D al 3D](https://goo.gl/photos/85PGmktD5Kt8DtNi9)
 * [Sesión 5: Diseño 3D (II): Operaciones booleanas)(https://goo.gl/photos/ysrrfvUjVugVGYSq9)
 * [Sesión 6: Electrónica](https://goo.gl/photos/zGSqa7GqwT7s5YVm9)
-* Sesión 7
+* [Sesión 7: Proyectos](https://goo.gl/photos/sMFJYh2vLRovu5JH6)
 * Sesión 8
 * Sesión 9
 * [Sesión 10: Visita al Makespace Madrid](https://goo.gl/photos/89VvyEqQWU2DwE8i6)
