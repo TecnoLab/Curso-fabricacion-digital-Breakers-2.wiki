@@ -19,7 +19,7 @@
 * [Sesión 3: Diseño 2D (II). Camisetas](https://goo.gl/photos/H6xyCA4hXvtvYP9WA)
 * [Sesión 4: Diseño 3D (I): Paso del 2D al 3D](https://goo.gl/photos/85PGmktD5Kt8DtNi9)
 * [Sesión 5: Diseño 3D (II): Operaciones booleanas)(https://goo.gl/photos/ysrrfvUjVugVGYSq9)
-* Sesión 6
+* [Sesión 6: Electrónica](https://goo.gl/photos/zGSqa7GqwT7s5YVm9)
 * Sesión 7
 * Sesión 8
 * Sesión 9
